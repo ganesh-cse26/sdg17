@@ -1,0 +1,270 @@
+{
+  "users": [
+    {
+      "id": "u_pub",
+      "name": "Ananya Krishnan",
+      "role": "public",
+      "email": "public@juntos.org",
+      "phone": "+91 98765 43210",
+      "city": "Coimbatore, Tamil Nadu",
+      "pass": "1234"
+    },
+    {
+      "id": "u_vol",
+      "name": "Karthik Subramanian",
+      "role": "volunteer",
+      "email": "volunteer@juntos.org",
+      "phone": "+91 98400 11223",
+      "city": "Chennai, Tamil Nadu",
+      "pass": "1234"
+    },
+    {
+      "id": "u_don",
+      "name": "Priya Deshmukh",
+      "role": "donor",
+      "email": "donor@juntos.org",
+      "phone": "+91 99000 55443",
+      "city": "Pune, Maharashtra",
+      "pass": "1234"
+    },
+    {
+      "id": "u_org",
+      "name": "Aravind CSR Foundation",
+      "role": "organization",
+      "email": "org@juntos.org",
+      "phone": "+91 98200 77665",
+      "city": "Bengaluru, Karnataka",
+      "pass": "1234"
+    },
+    {
+      "id": "u_ngo",
+      "name": "HopeBridge NGO",
+      "role": "ngo",
+      "email": "ngo@juntos.org",
+      "phone": "+91 98111 22334",
+      "city": "Madurai, Tamil Nadu",
+      "pass": "1234"
+    }
+  ],
+  "problems": [
+    {
+      "id": "p1",
+      "title": "Clean Drinking Water RO Unit for Pollachi Rural School",
+      "sdg": 6,
+      "support": "Funding (₹)",
+      "amountNeeded": 120000,
+      "amountRaised": 65000,
+      "organizer": "Ananya Krishnan",
+      "ownerId": "u_pub",
+      "location": "Pollachi, Coimbatore",
+      "whatsapp": "+91 98765 43210",
+      "email": "ananya@community.org",
+      "description": "380 school children face unsafe borewell water. Seeking ₹1,20,000 for solar RO filtration and 2 water-testing volunteers.",
+      "status": "In Action",
+      "adoptedBy": "HopeBridge NGO",
+      "volunteers": ["Karthik Subramanian"],
+      "date": "2026-12-12"
+    },
+    {
+      "id": "p2",
+      "title": "Evening Digital Literacy & Laptop Lab for First-Gen Students",
+      "sdg": 4,
+      "support": "Volunteers & Experts",
+      "amountNeeded": 75000,
+      "amountRaised": 30000,
+      "organizer": "Ramesh Babu",
+      "ownerId": "u_pub",
+      "location": "Madurai, Tamil Nadu",
+      "whatsapp": "+91 97890 33112",
+      "email": "ramesh@madurailib.org",
+      "description": "Need volunteer teachers in coding & spoken English plus ₹75,000 for 4 refurbished laptops and Wi-Fi setup.",
+      "status": "Open",
+      "adoptedBy": "",
+      "volunteers": [],
+      "date": "2026-12-14"
+    },
+    {
+      "id": "p3",
+      "title": "Mobile Maternal Health & Anemia Screening Camp",
+      "sdg": 3,
+      "support": "NGO Partnership",
+      "amountNeeded": 150000,
+      "amountRaised": 90000,
+      "organizer": "Lakshmi SHG",
+      "ownerId": "u_pub",
+      "location": "Salem, Tamil Nadu",
+      "whatsapp": "+91 96770 44556",
+      "email": "lakshmi@salemcare.org",
+      "description": "Weekly mobile medical checkups and iron supplements across 6 rural hamlets. Looking for doctors, nurses, and NGO partners.",
+      "status": "In Action",
+      "adoptedBy": "HopeBridge NGO",
+      "volunteers": ["Dr. Meera Nair"],
+      "date": "2026-12-15"
+    },
+    {
+      "id": "p4",
+      "title": "Community Surplus Food Recovery & Zero-Hunger Kitchen",
+      "sdg": 2,
+      "support": "Organization / CSR Support",
+      "amountNeeded": 95000,
+      "amountRaised": 95000,
+      "organizer": "Nadia Rahman",
+      "ownerId": "u_pub",
+      "location": "Kochi, Kerala",
+      "whatsapp": "+91 94470 88221",
+      "email": "meals@coastcare.org",
+      "description": "Collecting hygienic surplus food from hostels and events to serve 300 daily-wage families every evening.",
+      "status": "Resolved",
+      "adoptedBy": "CoastCare NGO",
+      "volunteers": ["Karthik Subramanian"],
+      "date": "2026-12-10"
+    }
+  ],
+  "directory": [
+    {
+      "id": "v1",
+      "role": "Volunteer",
+      "name": "Karthik Subramanian",
+      "sdg": 4,
+      "skill": "STEM Tutoring & Community Coordination",
+      "city": "Chennai",
+      "whatsapp": "+91 98400 11223",
+      "phone": "+91 98400 11223",
+      "web": ""
+    },
+    {
+      "id": "v2",
+      "role": "Volunteer",
+      "name": "Meera Sundaram",
+      "sdg": 6,
+      "skill": "Water Testing & Rural Field Support",
+      "city": "Coimbatore",
+      "whatsapp": "+91 98765 10203",
+      "phone": "+91 98765 10203",
+      "web": ""
+    },
+    {
+      "id": "v3",
+      "role": "Volunteer",
+      "name": "Arjun Verma",
+      "sdg": 13,
+      "skill": "Lake Cleanup & Tree Plantation Drives",
+      "city": "Bengaluru",
+      "whatsapp": "+91 97410 44551",
+      "phone": "+91 97410 44551",
+      "web": ""
+    },
+    {
+      "id": "e1",
+      "role": "Expert",
+      "name": "Dr. Meera Nair",
+      "sdg": 3,
+      "skill": "Public Health Physician & Maternal Care Advisor",
+      "city": "Kochi / Remote",
+      "whatsapp": "+91 94460 22119",
+      "phone": "+91 94460 22119",
+      "web": ""
+    },
+    {
+      "id": "e2",
+      "role": "Expert",
+      "name": "Rohan Kulkarni",
+      "sdg": 7,
+      "skill": "Solar Micro-Grid & Clean Energy Engineer",
+      "city": "Pune / Remote",
+      "whatsapp": "+91 97654 22110",
+      "phone": "+91 97654 22110",
+      "web": ""
+    },
+    {
+      "id": "e3",
+      "role": "Expert",
+      "name": "Adv. Kavitha Rao",
+      "sdg": 16,
+      "skill": "Pro-Bono Legal Aid & Citizen Rights Specialist",
+      "city": "Hyderabad / Remote",
+      "whatsapp": "+91 98490 66778",
+      "phone": "+91 98490 66778",
+      "web": ""
+    },
+    {
+      "id": "d1",
+      "role": "Donor",
+      "name": "Priya Deshmukh Impact Fund",
+      "sdg": 1,
+      "skill": "Micro-Grants: ₹25,000 – ₹2,50,000",
+      "city": "Pune / Pan-India",
+      "whatsapp": "+91 99000 55443",
+      "phone": "+91 99000 55443",
+      "web": "https://www.giveindia.org"
+    },
+    {
+      "id": "d2",
+      "role": "Donor",
+      "name": "Tata Trusts Grants Desk",
+      "sdg": 6,
+      "skill": "Community Grants: ₹5,00,000+",
+      "city": "Mumbai / Pan-India",
+      "whatsapp": "+91 98201 88990",
+      "phone": "+91 22 6665 8282",
+      "web": "https://www.tatatrusts.org"
+    },
+    {
+      "id": "d3",
+      "role": "Donor",
+      "name": "Gates Foundation India",
+      "sdg": 3,
+      "skill": "Health & Sanitation Grants (₹25,00,000+)",
+      "city": "New Delhi / Global",
+      "whatsapp": "+91 98100 44332",
+      "phone": "+91 11 4713 8800",
+      "web": "https://www.gatesfoundation.org"
+    },
+    {
+      "id": "n1",
+      "role": "NGO",
+      "name": "HopeBridge NGO",
+      "sdg": 3,
+      "skill": "Field Healthcare, Education & Water Projects",
+      "city": "Madurai & Bengaluru",
+      "whatsapp": "+91 98111 22334",
+      "phone": "+91 98111 22334",
+      "web": "https://www.smilefoundationindia.org"
+    },
+    {
+      "id": "n2",
+      "role": "NGO",
+      "name": "Goonj Partner Network",
+      "sdg": 1,
+      "skill": "Rural Material Aid & Disaster Relief",
+      "city": "New Delhi / Pan-India",
+      "whatsapp": "+91 98110 23510",
+      "phone": "+91 11 2697 2351",
+      "web": "https://goonj.org"
+    },
+    {
+      "id": "n3",
+      "role": "NGO",
+      "name": "Aravind CSR & Civic Org",
+      "sdg": 8,
+      "skill": "Corporate CSR Sponsorship (₹1,00,000+)",
+      "city": "Bengaluru",
+      "whatsapp": "+91 98200 77665",
+      "phone": "+91 98200 77665",
+      "web": "https://www.undp.org"
+    }
+  ],
+  "actions": [
+    {
+      "id": "a1",
+      "problemId": "p1",
+      "problemTitle": "Clean Drinking Water RO Unit for Pollachi Rural School",
+      "by": "Priya Deshmukh",
+      "role": "donor",
+      "rupees": 65000,
+      "note": "Funded first 50% milestone for RO unit.",
+      "date": "2026-12-13"
+    }
+  ],
+  "inquiries": []
+}

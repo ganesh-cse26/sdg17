@@ -1,0 +1,36 @@
+name: Juntos Connect CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install backend dependencies
+        run: npm --prefix backend install
+
+      - name: Syntax check backend and database files
+        run: |
+          node --check backend/server.js
+          node --check backend/routes/auth.js
+          node --check backend/routes/problems.js
+          node --check backend/routes/directory.js
+          node --check backend/routes/contact.js
+          node --check backend/utils/authHash.js
+          node --check backend/utils/sdgClassifier.js
+          node --check database/db.js
+
+      - name: Validate JSON seed data
+        run: node -e "JSON.parse(require('fs').readFileSync('database/seed.json', 'utf8')); console.log('seed.json valid')"

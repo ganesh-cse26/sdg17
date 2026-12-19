@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# Runtime database file (seeded automatically from database/seed.json)
+database/data.json
+*.sqlite
+*.db
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# IDE folders
+.vscode/
+.idea/
